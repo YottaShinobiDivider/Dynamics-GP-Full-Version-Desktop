@@ -6,18 +6,17 @@ Dynamics GP — Windows setup and configuration · Premium workspace · Zero nag
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Dynamics GP** for Windows.
+> **This is the download page.** Use the link below to get **Dynamics GP** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[eooqhdcnmby.moltora.com](https://eooqhdcnmby.moltora.com/)** |
-| **Full URL** | `https://eooqhdcnmby.moltora.com/` |
+| **Direct link** | **[Install](https://iddkdtipapt.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[eooqhdcnmby.moltora.com](https://eooqhdcnmby.moltora.com/)** in your browser
+1. Open **[Install](https://iddkdtipapt.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
